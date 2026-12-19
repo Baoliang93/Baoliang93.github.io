@@ -64,6 +64,10 @@
     "scholar": "vV6vV6tmYwMC",
     "citations": 2,
     "record": "https://dblp.org/rec/journals/tip/ChenLM26",
+    "figure": "acl-iqa.png",
+    "summary": "ACL-IQA combines adversarial and collaborative learning to assess both the visual quality of AI-generated images and how well they match the prompt.",
+    "rank": 5,
+    "title_url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-TW&user=w_WL27oAAAAJ&sortby=pubdate&citation_for_view=w_WL27oAAAAJ:vV6vV6tmYwMC",
     "details": "35, 9635–9647",
     "code": "https://github.com/LQAMEI/ACL-IQA"
   },
@@ -647,9 +651,6 @@
     "doi": "10.1109/TIP.2021.3084750",
     "record": "https://dblp.org/rec/journals/tip/ChenLFW21",
     "arxiv": "2008.08561",
-    "figure": "uda.png",
-    "summary": "Unsupervised domain adaptation transfers quality prediction from natural images to screen content without target quality labels.",
-    "rank": 5,
     "details": "30, 5463–5476"
   },
   {

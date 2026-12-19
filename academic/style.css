@@ -58,6 +58,7 @@ article{display:grid;grid-template-columns:37% minmax(0,1fr);gap:24px;position:r
 .thumb img{display:block;width:100%;aspect-ratio:2.15;object-fit:contain}.thumb:hover{border-color:#aac8e4}
 .venue{display:flex;align-items:center;gap:9px;flex-wrap:wrap;color:var(--wine);font-weight:600;font-size:13px}
 .venue small{font-size:12px}
+#papers:not(.archive) article:has(.thumb) .venue small{display:none}
 #papers:not(.archive) article:has(.thumb) .venue span{position:absolute;top:14px;left:10px;background:#264f7b;color:white;box-shadow:0 1px 4px #0001;font-size:12px;font-weight:600;padding:3px 9px;border-radius:2px 4px 4px 2px;pointer-events:none}
 h3{font-size:17.5px;font-weight:650;letter-spacing:-.15px;margin:2px 0 6px}
 h3 a{color:inherit}.authors,.summary{font-size:14px;line-height:1.47}.authors{color:var(--muted)}

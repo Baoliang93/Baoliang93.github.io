@@ -52,7 +52,7 @@ def pub(a):
     links.append(link(a['source'],'Scholar'+(' · '+str(a['citations'])+' citations' if a.get('citations') else '')))
     summary='<p class="summary">'+e(a['summary'])+'</p>' if a.get('summary') else ''
     return f'''<article data-year="{a['year']}" data-rank="{rank}" data-count="{a.get('citations',0)}" data-pre="{int(a['venue']=='arXiv')}" data-names="{e(a['authors'])}" data-alt="{e(a.get('alternate',''))}">
-    {img}<div class="paper"><div class="venue">{tag}</div><h3>{link(a['link'],e(a['title']))}</h3>
+    {img}<div class="paper"><div class="venue">{tag}</div><h3>{link(a.get('title_url',a['link']),e(a['title']))}</h3>
     <div class="authors">{names(a)}</div><div class="links">{''.join(links)}</div>{summary}</div></article>'''
 def rows(k):
     return ''.join('<li><time>'+e(x[0])+'</time><div><strong>'+e(x[1])+'</strong> <span>'+e(x[2])+'</span>'+('<small>Advisor · '+e(x[3])+'</small>' if len(x)>3 and x[3] else '')+'</div></li>' for x in p[k])
