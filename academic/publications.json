@@ -144,6 +144,7 @@
   },
   {
     "title": "Paying Attention to Quality: Perceptual Optimization for Diffusion Sampling",
+    "corresponding": true,
     "authors": "Zhicheng Liao, Sijie Mai, Jieyu Zhan, Lingyu Zhu, Liang Xie, Hao Liu, Baoliang Chen",
     "year": 2026,
     "venue": "arXiv",

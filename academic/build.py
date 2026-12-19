@@ -16,6 +16,8 @@ assert len(byid)==len(papers), 'Repeated publication key'
 asset_dir=ROOT/'assets' if (ROOT/'assets').is_dir() else ROOT
 for a in papers:
     assert p['name'] in a['authors'] and a['title'] and a['venue'], a
+    if not isinstance(a.get('corresponding',False),bool):
+        raise ValueError('Use true or false for corresponding: '+a['title'])
     a['source']=(p['scholar']+'&view_op=view_citation&citation_for_view='+p['scholar'].split('user=')[-1]+':'+a['scholar']
                  if a.get('scholar') else 'https://scholar.google.com/scholar?q='+quote_plus('"'+a['title']+'"'))
     a['link']='https://doi.org/'+a['doi'] if a.get('doi') else ('https://arxiv.org/abs/'+a['arxiv'] if a.get('arxiv') else a.get('record',a['source']))
@@ -30,7 +32,8 @@ generate(p,papers,dst/'CV.pdf')
 def link(url,label,style=''):
     return f'<a href="{e(url)}" class="{style}" target="_blank" rel="noopener">{label}</a>'
 def names(x):
-    authors=e(x['authors']).replace(e(p['name']),'<strong>'+e(p['name'])+('*' if x.get('corresponding') else '')+'</strong>')
+    mark='<sup class="corr" title="Corresponding author" aria-label="Corresponding author">*</sup>' if x.get('corresponding') else ''
+    authors=e(x['authors']).replace(e(p['name']),'<strong>'+e(p['name'])+mark+'</strong>')
     if authors.count(',')>11:
         a=authors.split(', ')
         return ', '.join(a[:3])+', …, '+next(i for i in a[3:] if '<strong>' in i)+', …' if '<strong>' not in ','.join(a[:3]) else ', '.join(a[:4])+', et al.'

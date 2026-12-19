@@ -83,7 +83,8 @@ def generate(p,works,path):
         if draw:text(L,y-10,f'{num:02d}',9.5,'Helvetica-Bold',burgundy)
         url=escape(a['link'],{'"':'&quot;'})
         y=block(x,y,'<a href="'+url+'">'+escape(a['title'])+'</a>',10.6,12.7,ink,'Helvetica-Bold',draw)-2
-        aut=escape(a['authors']).replace(escape(p['name']),'<b>'+escape(p['name'])+('*' if a.get('corresponding') else '')+'</b>')
+        mark=f'<font color="{burgundy}"><super rise="2" size="9">*</super></font>' if a.get('corresponding') else ''
+        aut=escape(a['authors']).replace(escape(p['name']),'<b>'+escape(p['name']).replace(' ','&#160;')+mark+'</b>')
         y=block(x,y,aut,9.55,11.7,muted,draw=draw)-2
         label=a['venue'] if a['venue']!='arXiv' else 'arXiv:'+a['arxiv']
         if label in ('TPAMI','TIP','TCSVT','TMM','TIFS','TBC','TIM','MultiMedia'):label='IEEE '+label
@@ -94,7 +95,7 @@ def generate(p,works,path):
             text(x,y-9,label,9.2,'Helvetica-Bold',burgundy,url=a['link'])
             text(R,y-9,'Scholar',9.1,color=muted,right=True,url=a['source'])
             right=R-46
-            for k,caption in [('code','Code'),('dataset','Dataset'),('project','Project')]:
+            for k,caption in [('dataset','Dataset'),('project','Project')]:
                 if a.get(k):
                     text(right,y-9,caption,9.1,color=burgundy,right=True,url=a[k])
                     right-=43
@@ -119,7 +120,11 @@ def generate(p,works,path):
             return min(choices)
         for i,j in split(0)[2]:
             y=section(header('Curriculum Vitae'),title+(' (continued)' if i else ''))
-            text(L,y-7,'Titles link to the paper or bibliographic record.   * Corresponding author for marked works.',9,color=muted)
+            if any(a.get('corresponding') for a in items[i:j]):
+                text(L,y-7,'* Corresponding author',9,'Helvetica-Bold',burgundy)
+                text(R,y-7,'Titles link to the paper or bibliographic record.',9,color=muted,right=True)
+            else:
+                text(L,y-7,'Titles link to the paper or bibliographic record.',9,color=muted)
             y-=27
             available=space-(reserve if pre and j==n else 0)
             gap=min(22,(available-sum(sizes[i:j]))/max(1,j-i-1))

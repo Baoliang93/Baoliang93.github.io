@@ -67,6 +67,9 @@ strong{font-weight:650;color:var(--ink)}.authors strong{color:var(--wine)}
 .archive article,article:not(:has(.thumb)){display:block;box-shadow:none;border:0;border-radius:0;border-bottom:1px solid var(--line);padding:12px 0;margin:0}
 .archive :is(.thumb,.summary){display:none}.archive h3{font-size:17px}
 .legend,footer{font-size:13px;color:var(--muted)}.legend{margin:14px 0}
+.author-key{margin:-5px 0 12px}.author-key strong,.corr{color:var(--wine)}
+.authors strong{white-space:nowrap}.corr{font-size:.95em;line-height:0;vertical-align:.23em;margin-left:1px}
+#publications:not(:has(#papers article:not([hidden]) .corr)) .author-key{display:none}
 #all{display:block;margin:18px auto 0;padding:7px 16px;font-size:14px}
 .rowlist li{padding:7px 0;grid-template-columns:195px auto;font-size:15px}
 .rowlist span:before{content:' · ';color:#7c96aa}.rowlist small{display:block;color:var(--muted);font-size:14px}
