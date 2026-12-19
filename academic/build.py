@@ -1,6 +1,7 @@
 """Generate the public page and CV from exactly the same two data files."""
 import base64, html, json, shutil
 from pathlib import Path
+from urllib.parse import quote_plus
 from string import Template
 from cv import generate
 
@@ -10,18 +11,19 @@ def e(value): return html.escape(str(value), quote=True)
 p=json.loads(read('profile.json'))
 papers=json.loads(read('publications.json'))
 papers.sort(key=lambda a:-a['year'])
-byid={a['scholar']:a for a in papers}
+byid={a.get('scholar') or a['doi']:a for a in papers}
 assert len(byid)==len(papers), 'Repeated publication key'
 asset_dir=ROOT/'assets' if (ROOT/'assets').is_dir() else ROOT
 for a in papers:
     assert p['name'] in a['authors'] and a['title'] and a['venue'], a
-    a['source']=p['scholar']+'&view_op=view_citation&citation_for_view='+p['scholar'].split('user=')[-1]+':'+a['scholar']
+    a['source']=(p['scholar']+'&view_op=view_citation&citation_for_view='+p['scholar'].split('user=')[-1]+':'+a['scholar']
+                 if a.get('scholar') else 'https://scholar.google.com/scholar?q='+quote_plus('"'+a['title']+'"'))
     a['link']='https://doi.org/'+a['doi'] if a.get('doi') else ('https://arxiv.org/abs/'+a['arxiv'] if a.get('arxiv') else a.get('record',a['source']))
     if a.get('figure'): assert (asset_dir/a['figure']).is_file()
 dst=ROOT/'public'
 dst.mkdir(exist_ok=True)
 (dst/'assets').mkdir(exist_ok=True)
-for asset in ['portrait.jpg']+[a['figure'] for a in papers if a.get('figure')]:
+for asset in ['portrait.png']+[a['figure'] for a in papers if a.get('figure')]:
     assert Path(asset).name==asset
     shutil.copyfile(asset_dir/asset,dst/'assets'/asset)
 generate(p,papers,dst/'CV.pdf')
@@ -45,10 +47,11 @@ def pub(a):
     if a.get('arxiv'): links.append(link('https://arxiv.org/pdf/'+a['arxiv'],'PDF'))
     if a.get('doi'): links.append(link(a['link'],'DOI'))
     elif a.get('record') and a['venue']!='arXiv': links.append(link(a['record'],'DBLP'))
-    if a.get('code'): links.append(link(a['code'],'GitHub'))
+    for k,label in [('code','Code'),('dataset','Dataset'),('project','Project')]:
+        if a.get(k): links.append(link(a[k],label,k))
     links.append(link(a['source'],'Scholar'+(' · '+str(a['citations'])+' citations' if a.get('citations') else '')))
     summary='<p class="summary">'+e(a['summary'])+'</p>' if a.get('summary') else ''
-    return f'''<article data-year="{a['year']}" data-rank="{rank}" data-count="{a.get('citations',0)}" data-pre="{int(a['venue']=='arXiv')}" data-names="{e(a['authors'])}">
+    return f'''<article data-year="{a['year']}" data-rank="{rank}" data-count="{a.get('citations',0)}" data-pre="{int(a['venue']=='arXiv')}" data-names="{e(a['authors'])}" data-alt="{e(a.get('alternate',''))}">
     {img}<div class="paper"><div class="venue">{tag}</div><h3>{link(a['link'],e(a['title']))}</h3>
     <div class="authors">{names(a)}</div><div class="links">{''.join(links)}</div>{summary}</div></article>'''
 def rows(k):

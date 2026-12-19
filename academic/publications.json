@@ -28,7 +28,8 @@
     "summary": "Distorted copies preserve scene content and reveal how much a multimodal model relies on semantics when judging quality.",
     "rank": 2,
     "note": "MLMC Best Poster",
-    "details": "2760–2768"
+    "details": "2760–2768",
+    "code": "https://github.com/BarryPan12138/Q-Debias"
   },
   {
     "title": "Beyond Cosine Similarity: Magnitude-Aware CLIP for No-Reference Image Quality Assessment",
@@ -40,11 +41,20 @@
     "record": "https://dblp.org/rec/conf/aaai/LiaoWSMZZJC26",
     "arxiv": "2511.09948",
     "code": "https://github.com/zhix000/MA-CLIP",
-    "figure": "clip.svg",
-    "summary": "Combining CLIP feature magnitude with text–image similarity improves quality prediction without additional training.",
+    "figure": "ma-clip-fig1.png",
+    "summary": "Figure 1. Cosine similarity separates high-quality images more reliably, while feature magnitude better distinguishes low-quality images.",
     "corresponding": true,
     "rank": 3,
     "details": "6934–6942"
+  },
+  {
+    "title": "FQD-R1: Fine-Grained Quality Decision via Ambiguity-Aware Memory and Saliency-Grounded Reasoning",
+    "authors": "Tian Qiu, Baoliang Chen, Jiaye Chen, Jieyu Zhan",
+    "year": 2026,
+    "venue": "Pacific Graphics",
+    "doi": "10.2312/pg.20261049",
+    "code": "https://github.com/1Ashe/FineQuality-R1",
+    "note": "Co-first author"
   },
   {
     "title": "Bridging Adversarial and Collaborative Learning for AI-Generated Image Quality Assessment",
@@ -54,7 +64,8 @@
     "scholar": "vV6vV6tmYwMC",
     "citations": 2,
     "record": "https://dblp.org/rec/journals/tip/ChenLM26",
-    "details": "35, 9635–9647"
+    "details": "35, 9635–9647",
+    "code": "https://github.com/LQAMEI/ACL-IQA"
   },
   {
     "title": "Disentangling Bias by Modeling Intra- and Inter-Modal Causal Attention for Multimodal Sentiment Analysis",
@@ -76,12 +87,14 @@
   },
   {
     "title": "Just Noticeable Difference Measurement for Point Cloud Compression: A Benchmark Dataset and Prediction Network",
-    "authors": "L. Xie, S. Fan, W. Gao, Baoliang Chen, A. Zeng, G. Li, W. Gao",
+    "authors": "Liang Xie, Songlin Fan, Wenxu Gao, Baoliang Chen, An Zeng, Ge Li, Wei Gao",
     "year": 2026,
     "venue": "TIM",
     "scholar": "J_g5lzvAfSwC",
     "citations": 11,
-    "details": "75, 1–17"
+    "details": "75, 1–17",
+    "doi": "10.1109/TIM.2026.3680192",
+    "dataset": "https://github.com/Heroism502/PKU-JND"
   },
   {
     "title": "Temporal Quality Aggregation for VQA: Benchmark and Psychology-Inspired Model",
@@ -102,7 +115,8 @@
     "scholar": "pqnbT2bcN3wC",
     "citations": 0,
     "record": "https://dblp.org/rec/conf/icmcs/JiangZCKLLXYWCSZZLGZLYG26",
-    "details": "1–6"
+    "details": "1–6",
+    "project": "https://chengyanjiang.github.io/icme26-droneiqa/"
   },
   {
     "title": "DyGSBench: The ICME 2026 Grand Challenge on Dynamic 3D Gaussian Splatting Compression",
@@ -126,16 +140,17 @@
   },
   {
     "title": "Paying Attention to Quality: Perceptual Optimization for Diffusion Sampling",
-    "authors": "Z. Liao, S. Mai, J. Zhan, L. Zhu, L. Xie, H. Liu, Baoliang Chen",
+    "authors": "Zhicheng Liao, Sijie Mai, Jieyu Zhan, Lingyu Zhu, Liang Xie, Hao Liu, Baoliang Chen",
     "year": 2026,
     "venue": "arXiv",
     "scholar": "g5m5HwL7SMYC",
     "citations": 0,
-    "arxiv": "2612.09738"
+    "arxiv": "2612.09738",
+    "project": "https://zhix000.github.io/IGAO/"
   },
   {
     "title": "Psychometrics-Inspired Coreset Selection for Image Quality Assessment",
-    "authors": "S. Jiang, X. Shen, Baoliang Chen",
+    "authors": "Susu Jiang, Xuelin Shen, Baoliang Chen",
     "year": 2026,
     "venue": "arXiv",
     "scholar": "M05iB0D1s5AC",
@@ -144,7 +159,7 @@
   },
   {
     "title": "FlyVQA: Seeing Video Frame Interpolation Quality through Fly Eyes",
-    "authors": "Baoliang Chen, L. Zhu, Z. Zhong, S. Wang",
+    "authors": "Baoliang Chen, Lingyu Zhu, Zhiwei Zhong, Shiqi Wang",
     "year": 2026,
     "venue": "arXiv",
     "scholar": "ldfaerwXgEUC",
@@ -152,14 +167,17 @@
     "arxiv": "2611.24012"
   },
   {
-    "title": "EduVQA: Benchmarking AI-Generated Video Quality Assessment for Education",
-    "authors": "Baoliang Chen, Xinlong Bu, Lingyu Zhu, Hanwei Zhu, Xiangjie Sui",
+    "title": "EduVQA: Towards Concept-Aware Assessment of Educational AI-Generated Videos",
+    "authors": "Baoliang Chen, Xinlong Bu, Hanwei Zhu, Lingyu Zhu, Jieyu Zhan",
     "year": 2026,
     "venue": "arXiv",
     "scholar": "NaGl4SEjCO4C",
     "citations": 1,
     "record": "https://dblp.org/rec/journals/corr/abs-2603-03066",
-    "arxiv": "2603.03066"
+    "arxiv": "2603.03066",
+    "dataset": "https://github.com/EduVQA/EduVQA",
+    "project": "https://eduvqa.github.io/",
+    "alternate": "EduVQA: Benchmarking AI-Generated Video Quality Assessment for Education"
   },
   {
     "title": "Monotonic and Invertible Network: A General Framework for Learning IQA Model from Mixed Datasets",
@@ -169,7 +187,8 @@
     "scholar": "k_IJM867U9cC",
     "citations": 11,
     "record": "https://dblp.org/rec/journals/ijcv/ChenXSW25",
-    "details": "133(11), 7924–7945"
+    "details": "133(11), 7924–7945",
+    "code": "https://github.com/KANGX99/MIMI"
   },
   {
     "title": "Debiased Mapping for Full-Reference Image Quality Assessment",
@@ -190,7 +209,8 @@
     "scholar": "-f6ydRqryjwC",
     "citations": 34,
     "record": "https://dblp.org/rec/journals/tmm/LuoCZCW25",
-    "details": "27, 2001–2014"
+    "details": "27, 2001–2014",
+    "code": "https://github.com/hluo29/RCNet"
   },
   {
     "title": "HFGlobalFormer: When High-Frequency Recovery Meets Global Context Modeling for Compressed Image Deraindrop",
@@ -210,7 +230,11 @@
     "scholar": "7PzlFSSx8tAC",
     "citations": 30,
     "record": "https://dblp.org/rec/journals/tip/ZhuCZWL25",
-    "details": "34, 7859–7873"
+    "details": "34, 7859–7873",
+    "code": "https://github.com/h4nwei/DeepDC",
+    "arxiv": "2211.04927",
+    "doi": "10.1109/TIP.2025.3635025",
+    "alternate": "From Distance to Dependency: A Paradigm Shift of Full-reference Image Quality Assessment"
   },
   {
     "title": "AI-generated Image Quality Assessment in Visual Communication",
@@ -220,7 +244,8 @@
     "scholar": "HDshCWvjkbEC",
     "citations": 33,
     "record": "https://dblp.org/rec/conf/aaai/TianLCZ0K25",
-    "details": "7392–7400"
+    "details": "7392–7400",
+    "dataset": "https://github.com/ytian73/AIGI-VC"
   },
   {
     "title": "Learning-Based Compression for Noisy Images in the Wild",
@@ -252,7 +277,8 @@
     "citations": 2,
     "record": "https://dblp.org/rec/conf/prcv/HuangWZZXWC25",
     "corresponding": true,
-    "details": "426–439"
+    "details": "426–439",
+    "code": "https://github.com/cydxf/Q-Doc"
   },
   {
     "title": "Simple Lines, Big Ideas: Towards Interpretable Assessment of Human Creativity from Drawings",
@@ -262,7 +288,8 @@
     "scholar": "hMod-77fHWUC",
     "citations": 0,
     "record": "https://dblp.org/rec/conf/prcv/LinSZZZCM25",
-    "details": "63–77"
+    "details": "63–77",
+    "code": "https://github.com/WonderOfU9/CSCA_PRCV_2025"
   },
   {
     "title": "The Loop Game: Quality Assessment and Optimization for Low-Light Image Enhancement",
@@ -284,17 +311,20 @@
     "citations": 6,
     "record": "https://dblp.org/rec/journals/corr/abs-2512-22780",
     "arxiv": "2512.22780",
-    "corresponding": true
+    "corresponding": true,
+    "code": "https://github.com/zhix000/AGQG"
   },
   {
-    "title": "Benchmarking Corruption Robustness of LVLMs: A Discriminative Benchmark and Robustness Alignment Metric",
+    "title": "Diagnosing Corruption-Induced Reliability Failures in Vision-Language Models",
     "authors": "Xiangjie Sui, Songyang Li, Hanwei Zhu, Baoliang Chen, Yuming Fang, Xin Sun",
     "year": 2025,
     "venue": "arXiv",
     "scholar": "NMxIlDl6LWMC",
     "citations": 3,
     "record": "https://dblp.org/rec/journals/corr/abs-2511-19032",
-    "arxiv": "2511.19032"
+    "arxiv": "2511.19032",
+    "code": "https://github.com/xiangjieSui/Bench-C",
+    "alternate": "Benchmarking Corruption Robustness of LVLMs: A Discriminative Benchmark and Robustness Alignment Metric"
   },
   {
     "title": "AgenticIQA: An Agentic Framework for Adaptive and Interpretable Image Quality Assessment",
@@ -328,7 +358,8 @@
     "citations": 137,
     "record": "https://dblp.org/rec/conf/nips/Zhu0LZC0FZL024",
     "note": "Spotlight",
-    "details": "37, 32611–32629"
+    "details": "37, 32611–32629",
+    "code": "https://github.com/Q-Future/Compare2Score"
   },
   {
     "title": "Unrolled Decomposed Unpaired Learning for Controllable Low-Light Video Enhancement",
@@ -338,7 +369,8 @@
     "scholar": "hC7cP41nSMkC",
     "citations": 24,
     "record": "https://dblp.org/rec/conf/eccv/ZhuYCZNMW24",
-    "details": "329–347"
+    "details": "329–347",
+    "code": "https://github.com/lingyzhu0101/UDU"
   },
   {
     "title": "Temporally Consistent Enhancement of Low-Light Videos via Spatial-Temporal Compatible Learning",
@@ -348,7 +380,8 @@
     "scholar": "ZeXyd9-uunAC",
     "citations": 42,
     "record": "https://dblp.org/rec/journals/ijcv/ZhuYCZMW24",
-    "details": "132(10), 4703–4723"
+    "details": "132(10), 4703–4723",
+    "code": "https://github.com/lingyzhu0101/low-light-video-enhancement"
   },
   {
     "title": "Towards Thousands to One Reference: Can We Trust the Reference Image for Quality Assessment?",
@@ -359,7 +392,8 @@
     "citations": 7,
     "doi": "10.1109/TMM.2023.3310268",
     "record": "https://dblp.org/rec/journals/tmm/TianCWK24",
-    "details": "26, 3278–3290"
+    "details": "26, 3278–3290",
+    "code": "https://github.com/ytian73/FLRE"
   },
   {
     "title": "Gap-Closing Matters: Perceptual Quality Evaluation and Optimization of Low-Light Image Enhancement",
@@ -382,7 +416,8 @@
     "citations": 32,
     "record": "https://dblp.org/rec/journals/tmm/LiCCWWL24",
     "details": "26, 8596–8608",
-    "arxiv": "2304.07056"
+    "arxiv": "2304.07056",
+    "code": "https://github.com/Yixuanli423/Compressed-Face-Videos-Quality-Assessment"
   },
   {
     "title": "CodedBGT: Code Bank-Guided Transformer for Low-Light Image Enhancement",
@@ -402,7 +437,8 @@
     "scholar": "QIV2ME_5wuYC",
     "citations": 19,
     "record": "https://dblp.org/rec/journals/tcsv/ZhuC0CS024",
-    "details": "34(7), 6403–6415"
+    "details": "34(7), 6403–6415",
+    "code": "https://github.com/h4nwei/STRA-VQA"
   },
   {
     "title": "2AFC Prompting of Large Multimodal Models for Image Quality Assessment",
@@ -413,7 +449,8 @@
     "citations": 48,
     "record": "https://dblp.org/rec/journals/tcsv/ZhuSCLCFW24",
     "arxiv": "2402.01162",
-    "details": "34(12), 12873–12878"
+    "details": "34(12), 12873–12878",
+    "code": "https://github.com/h4nwei/2AFC-LMMs"
   },
   {
     "title": "Causal Representation Learning for GAN-Generated Face Image Quality Assessment",
@@ -444,7 +481,8 @@
     "citations": 2,
     "record": "https://dblp.org/rec/conf/icmcs/XiaoWHCS24",
     "corresponding": true,
-    "details": "1–6"
+    "details": "1–6",
+    "code": "https://github.com/KANGX99/SMIC"
   },
   {
     "title": "Diffusion-Based Bit-Depth Expansion",
@@ -454,7 +492,8 @@
     "scholar": "mB3voiENLucC",
     "citations": 9,
     "record": "https://dblp.org/rec/conf/mmsp/Lu0CF024",
-    "details": "1–6"
+    "details": "1–6",
+    "code": "https://github.com/lingyzhu0101/Bit_Depth_Expansion"
   },
   {
     "title": "Troubleshooting Ethnic Quality Bias with Curriculum Domain Adaptation for Face Image Quality Assessment",
@@ -463,7 +502,8 @@
     "venue": "ICCV",
     "scholar": "4DMP91E08xMC",
     "citations": 18,
-    "record": "https://dblp.org/rec/conf/iccv/OuCL0K23"
+    "record": "https://dblp.org/rec/conf/iccv/OuCL0K23",
+    "code": "https://github.com/oufuzhao/EQBM"
   },
   {
     "title": "Learning Spatiotemporal Interactions for User-Generated Video Quality Assessment",
@@ -474,7 +514,8 @@
     "citations": 46,
     "doi": "10.1109/TCSVT.2022.3207148",
     "record": "https://dblp.org/rec/journals/tcsv/ZhuCZW23",
-    "details": "33(3), 1031–1042"
+    "details": "33(3), 1031–1042",
+    "code": "https://github.com/h4nwei/STI-VQA"
   },
   {
     "title": "Learning from Mixed Datasets: A Monotonic Image Quality Assessment Model",
@@ -484,7 +525,8 @@
     "scholar": "KlAtU1dfN6UC",
     "citations": 17,
     "doi": "10.1049/ell2.12698",
-    "arxiv": "2209.10451"
+    "arxiv": "2209.10451",
+    "code": "https://github.com/fzp0424/MonotonicIQA"
   },
   {
     "title": "Lens-to-Lens Bokeh Effect Transformation: NTIRE 2023 Challenge Report",
@@ -534,7 +576,8 @@
     "citations": 45,
     "doi": "10.1109/TCSVT.2022.3146731",
     "record": "https://dblp.org/rec/journals/tcsv/ZhuYCLW22",
-    "details": "32(8), 5068–5079"
+    "details": "32(8), 5068–5079",
+    "code": "https://github.com/lingyzhu0101/GEMSC"
   },
   {
     "title": "Appearance Matters, So Does Audio: Revealing the Hidden Face via Cross-Modality Transfer",
@@ -556,7 +599,8 @@
     "citations": 164,
     "doi": "10.1109/TIFS.2022.3169921",
     "record": "https://dblp.org/rec/journals/tifs/KongCLWRK22",
-    "details": "17, 1741–1756"
+    "details": "17, 1741–1756",
+    "code": "https://github.com/ChenqiKONG/Detect_and_Locate"
   },
   {
     "title": "DeepWSD: Projecting Degradations in Perceptual Space to Wasserstein Distance in Deep Feature Space",
@@ -568,7 +612,8 @@
     "doi": "10.1145/3503161.3548193",
     "record": "https://dblp.org/rec/conf/mm/LiaoCZ0ZK22",
     "arxiv": "2208.03323",
-    "details": "970–978"
+    "details": "970–978",
+    "code": "https://github.com/Buka-Xing/DeepWSD"
   },
   {
     "title": "No-reference Image Quality Assessment via Non-local Dependency Modeling",
@@ -579,7 +624,8 @@
     "citations": 16,
     "doi": "10.1109/MMSP55362.2022.9950035",
     "record": "https://dblp.org/rec/conf/mmsp/JiaCLW22",
-    "details": "1–6"
+    "details": "1–6",
+    "code": "https://github.com/SuperBruceJia/NLNet-IQA"
   },
   {
     "title": "Generalized Visual Quality Assessment of GAN-Generated Face Images",
@@ -590,25 +636,6 @@
     "citations": 14,
     "record": "https://dblp.org/rec/journals/corr/abs-2201-11975",
     "arxiv": "2201.11975"
-  },
-  {
-    "title": "Just Noticeable Difference Modeling for Face Recognition System",
-    "authors": "Yu Tian, Zhangkai Ni, Baoliang Chen, Shurun Wang, Shiqi Wang, Hanli Wang, Sam Kwong",
-    "year": 2022,
-    "venue": "arXiv",
-    "scholar": "3fE2CSJIrl8C",
-    "citations": 7,
-    "arxiv": "2209.05856"
-  },
-  {
-    "title": "From Distance to Dependency: A Paradigm Shift of Full-reference Image Quality Assessment",
-    "authors": "Hanwei Zhu, Baoliang Chen, Lingyu Zhu, Z. Feng, Shiqi Wang",
-    "year": 2022,
-    "venue": "arXiv",
-    "scholar": "_kc_bZDykSQC",
-    "citations": 2,
-    "record": "https://dblp.org/rec/journals/corr/abs-2211-04927",
-    "arxiv": "2211.04927"
   },
   {
     "title": "No-Reference Screen Content Image Quality Assessment With Unsupervised Domain Adaptation",
@@ -657,7 +684,8 @@
     "citations": 14,
     "doi": "10.1145/3474085.3475183",
     "record": "https://dblp.org/rec/conf/mm/LiC0HF021",
-    "details": "3728–3736"
+    "details": "3728–3736",
+    "code": "https://github.com/wlkdb/pugcq_create"
   },
   {
     "title": "Face Anti-Spoofing by Fusing High and Low Frequency Features for Advanced Generalization Capability",

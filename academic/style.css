@@ -43,7 +43,11 @@ time{font-weight:600;font-size:14px;color:var(--wine);font-variant-numeric:tabul
 #news{margin-bottom:31px}
 .sch,#reset{font-size:14px;font-weight:600}
 .tools{margin:12px 0 16px;flex-wrap:wrap}
-.tabs{gap:17px}.tabs button{font-size:14px;font-weight:600;color:var(--muted);padding:5px 0}
+.tabs{gap:clamp(10px,2.7vw,17px);flex-wrap:wrap}.tabs button{font-size:14px;font-weight:600;color:var(--muted);padding:5px 0}
+.links{flex-wrap:wrap}.links a.code{color:var(--wine);font-weight:700}
+article[data-rank="3"] .thumb{padding:22px 6px 6px}
+article[data-rank="3"] .thumb img{aspect-ratio:1.55;max-height:235px}
+p a[href^="mailto:"]{white-space:nowrap}
 .tabs button[aria-pressed=true]{color:var(--wine);box-shadow:inset 0 -2px var(--wine)}
 .tabs span{font-size:12px;color:#506d89}
 .filters{gap:6px}input,select{min-width:0;background:white;font-size:13px;color:#465670;padding:4px 6px;height:30px;border:1px solid #d4e1ed;border-radius:4px}

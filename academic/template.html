@@ -20,7 +20,7 @@
 <button id="menu" aria-label="Navigation menu" aria-controls="navigation" aria-expanded="false">☰</button></div></header>
 <div class="wrap layout">
 <aside aria-label="Academic profile">
-<img class="portrait" width="170" height="194" src="assets/portrait.jpg" alt="$name">
+<img class="portrait" width="170" height="194" src="assets/portrait.png" alt="$name">
 <div class="identity"><div class="author">$name</div>
 <div class="position">$role</div>
 <div class="org">$department<br><a href="$cityu">$university</a></div></div>
@@ -43,7 +43,7 @@
 <section id="news"><h2>News</h2><ul id="newsitems">$newslist</ul></section>
 <section id="publications"><div class="sectiontop"><h2 id="pubtitle">Selected Publications</h2><a class="sch" href="$scholar">Google Scholar ↗</a></div>
 <div class="tools"><div class="tabs" role="group" aria-label="Publication list">
-<button data-mode="selected" aria-pressed="true">Selected</button><button data-mode="all" aria-pressed="false">All <span>$total</span></button><button data-mode="pre" aria-pressed="false">Preprints</button></div>
+<button data-mode="selected" aria-pressed="true">Selected</button><button data-mode="all" aria-pressed="false">All <span>$total</span></button><button data-mode="pre" aria-pressed="false">Preprints</button><button data-mode="code" aria-pressed="false">With code <span id="code-count"></span></button></div>
 <div class="filters"><label><span class="sr">Search papers</span><input type="search" placeholder="Search papers…" autocomplete="off"></label><select aria-label="Publication year" id="year"><option value="">All years</option>$years</select><select aria-label="Sort by" id="sort"><option value="year">Newest</option><option value="cites">Most cited</option></select></div></div>
 <div id="results" role="status" class="sr"></div>
 <div id="papers">$pubs</div><p id="empty" hidden>No papers match these filters. <button id="reset">Clear filters</button></p>

@@ -82,9 +82,9 @@ def generate(p,works,path):
         x=L+31
         if draw:text(L,y-10,f'{num:02d}',9.5,'Helvetica-Bold',burgundy)
         url=escape(a['link'],{'"':'&quot;'})
-        y=block(x,y,'<a href="'+url+'">'+escape(a['title'])+'</a>',10.7,13,ink,'Helvetica-Bold',draw)-2
+        y=block(x,y,'<a href="'+url+'">'+escape(a['title'])+'</a>',10.6,12.7,ink,'Helvetica-Bold',draw)-2
         aut=escape(a['authors']).replace(escape(p['name']),'<b>'+escape(p['name'])+('*' if a.get('corresponding') else '')+'</b>')
-        y=block(x,y,aut,9.6,11.9,muted,draw=draw)-2
+        y=block(x,y,aut,9.55,11.7,muted,draw=draw)-2
         label=a['venue'] if a['venue']!='arXiv' else 'arXiv:'+a['arxiv']
         if label in ('TPAMI','TIP','TCSVT','TMM','TIFS','TBC','TIM','MultiMedia'):label='IEEE '+label
         label+='   /   '+str(a['year'])
@@ -93,7 +93,11 @@ def generate(p,works,path):
         if draw:
             text(x,y-9,label,9.2,'Helvetica-Bold',burgundy,url=a['link'])
             text(R,y-9,'Scholar',9.1,color=muted,right=True,url=a['source'])
-            if a.get('code'):text(R-46,y-9,'Code',9.1,color=burgundy,right=True,url=a['code'])
+            right=R-46
+            for k,caption in [('code','Code'),('dataset','Dataset'),('project','Project')]:
+                if a.get(k):
+                    text(right,y-9,caption,9.1,color=burgundy,right=True,url=a[k])
+                    right-=43
         return y-12
     for pre,title in [(False,'Publications'),(True,'Preprints')]:
         items=[a for a in works if (a['venue']=='arXiv')==pre]
@@ -107,7 +111,7 @@ def generate(p,works,path):
             if i==n:return 0,0,[]
             choices=[]
             for j in range(i+1,n+1):
-                left=space-sum(sizes[i:j])-9*(j-i-1)-(reserve if pre and j==n else 0)
+                left=space-sum(sizes[i:j])-7*(j-i-1)-(reserve if pre and j==n else 0)
                 if left<0:break
                 np,cost,ranges=split(j)
                 choices.append((np+1,cost+left**2,[(i,j)]+ranges))

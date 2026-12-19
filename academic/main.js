@@ -1,8 +1,9 @@
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
 const list=$('#papers'), papers=$$('article'), tabs=$$('.tabs button'), search=$('input'), year=$('#year'), sort=$('#sort');
 let mode='selected';
+$('#code-count').textContent=$$('article a.code').length;
 function render(){
-  $('#pubtitle').textContent=({selected:'Selected Publications',all:'All Publications',pre:'Preprints'})[mode];
+  $('#pubtitle').textContent=({selected:'Selected Publications',all:'All Publications',pre:'Preprints',code:'Papers with Code'})[mode];
   const q=search.value.trim().toLowerCase().split(/\s+/);
   tabs.forEach(t=>t.setAttribute('aria-pressed', t.dataset.mode===mode));
   list.classList.toggle('archive',mode!=='selected');
@@ -11,8 +12,9 @@ function render(){
   let n=0;
   for(const row of sorted){
     const data=row.dataset;
-    const match=mode==='selected'?+data.rank>0:mode==='all'||data.pre==='1';
-    const haystack=(data.names+' '+row.querySelector('h3').textContent+' '+row.querySelector('.venue').textContent+' '+(row.querySelector('.summary')?.textContent||'')).toLowerCase();
+    const match=mode==='selected'?+data.rank>0:mode==='all'||(mode==='code'?!!row.querySelector('a.code'):data.pre==='1');
+    const resources=Array.from(row.querySelectorAll('.code,.dataset,.project'),a=>a.href).join(' ');
+    const haystack=[data.names,data.alt,resources,row.querySelector('h3').textContent,row.querySelector('.venue').textContent,row.querySelector('.summary')?.textContent].join(' ').toLowerCase();
     row.hidden=!(match&&(!year.value||year.value===data.year)&&q.every(k=>haystack.includes(k)));
     if(!row.hidden)n++;
     list.append(row);
