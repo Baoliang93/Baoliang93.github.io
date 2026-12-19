@@ -1,0 +1,158 @@
+{
+  "name": "Baoliang Chen",
+  "chinese": "陈宝亮",
+  "email": "blchen6-c@my.cityu.edu.hk",
+  "department": "Department of Computer Science",
+  "location": "Hong Kong",
+  "updated": "19 Dec 2026",
+  "scholar": "https://scholar.google.com/citations?user=w_WL27oAAAAJ",
+  "github": "https://github.com/Baoliang93",
+  "orcid": "https://orcid.org/0000-0003-4884-6956",
+  "dblp": "https://dblp.org/pid/214/9545.html",
+  "cityu": "https://scholars.cityu.edu.hk/en/persons/blchen6/",
+  "research": "I study how people and machines judge the quality of images and videos. My work focuses on visual quality assessment, multimodal perception, and perceptual optimization for image enhancement and compression.",
+  "bio": "I received my Ph.D. in Computer Science from City University of Hong Kong in 2022, advised by Prof. Shiqi Wang. I previously worked at Nanyang Technological University and South China Normal University.",
+  "news": [
+    [
+      "Dec 2026",
+      "Our new preprint explores how visual quality can guide diffusion sampling.",
+      "g5m5HwL7SMYC"
+    ],
+    [
+      "Nov 2026",
+      "We introduce FlyVQA, a model inspired by fly vision for assessing video frame interpolation.",
+      "ldfaerwXgEUC"
+    ],
+    [
+      "Oct 2026",
+      "Our paper on correlation surfaces for IQA evaluation appeared in IEEE TPAMI.",
+      "BqipwSGYUEgC"
+    ],
+    [
+      "Jul 2026",
+      "Our work on perception bias in multimodal models received the Best Poster Award at IEEE MLMC.",
+      "TQgYirikUcIC"
+    ],
+    [
+      "2026",
+      "Two papers on image quality assessment appeared at AAAI 2026.",
+      "M3NEmzRMIkIC"
+    ]
+  ],
+  "appointments": [
+    [
+      "Oct 2026 – Present",
+      "Postdoctoral Researcher",
+      "City University of Hong Kong"
+    ],
+    [
+      "Apr 2026 – Sep 2026",
+      "Research Fellow",
+      "Nanyang Technological University"
+    ],
+    [
+      "Oct 2025 – Feb 2026",
+      "Visiting Scholar",
+      "Nanyang Technological University"
+    ],
+    [
+      "Jul 2024 – Apr 2026",
+      "Associate Professor",
+      "South China Normal University"
+    ],
+    [
+      "Jun 2022 – Jun 2024",
+      "Postdoctoral Researcher",
+      "City University of Hong Kong"
+    ]
+  ],
+  "education": [
+    [
+      "Jul 2019 – Jun 2022",
+      "Ph.D. in Computer Science",
+      "City University of Hong Kong",
+      "Prof. Shiqi Wang"
+    ],
+    [
+      "Sep 2015 – Jun 2018",
+      "M.S. in Intelligent Information Processing",
+      "Xidian University",
+      "Prof. Cheolkon Jung"
+    ],
+    [
+      "Sep 2011 – Jun 2015",
+      "B.S. in Electronic Information Science and Technology",
+      "Hefei University of Technology",
+      ""
+    ]
+  ],
+  "thesis": "Visual Quality Assessment and Optimization: Exploring Generalization Capability",
+  "awards": [
+    [
+      "2026",
+      "Best Poster Award",
+      "International Conference on Computer Vision, Image Processing and Computational Imaging (CVIP)"
+    ],
+    [
+      "2026",
+      "First Place",
+      "IEEE ICME Grand Challenge"
+    ],
+    [
+      "2026",
+      "Best Poster Award",
+      "IEEE International Symposium on Machine Learning and Media Computing (MLMC)"
+    ],
+    [
+      "2025",
+      "Rising Star Award",
+      "ACM Regional Chapter"
+    ],
+    [
+      "2024",
+      "Spotlight Paper",
+      "NeurIPS"
+    ],
+    [
+      "2022–23",
+      "Research Talent Support",
+      "Innovation and Technology Fund, Hong Kong"
+    ],
+    [
+      "2021",
+      "Outstanding Academic Performance Award",
+      "City University of Hong Kong"
+    ],
+    [
+      "2021",
+      "Research Tuition Scholarship",
+      "City University of Hong Kong"
+    ]
+  ],
+  "service": [
+    [
+      "Special Session Organizer",
+      "ICME 2027 · Generative Compression and Perceptual Quality Assessment: Challenges and Synergies"
+    ],
+    [
+      "Grand Challenge Organizer",
+      "ICME 2026 · Drone Image Quality Assessment"
+    ],
+    [
+      "Program Committee",
+      "ICML 2026, AAAI 2025, WWW 2024"
+    ],
+    [
+      "Journal Reviewer",
+      "IJCV, IEEE TPAMI, TIP, TMM, TCSVT, TIFS"
+    ],
+    [
+      "Conference Reviewer",
+      "CVPR, ICCV, ECCV, NeurIPS, ICML, AAAI, ACM MM"
+    ],
+    [
+      "Professional Society",
+      "Vice Secretary-General, ACM Guangzhou Chapter"
+    ]
+  ]
+}

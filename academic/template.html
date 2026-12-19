@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$name · $chinese | $university</title>
+<meta name="description" content="$name, $role at $university. $research">
+<style>$styles</style><script>document.documentElement.classList.add("js")</script></head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-6-6 6 6 6-6M4 15v5h16v-5"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5 11v6q7 5 14 0v-6M22 10v7"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path d="M8 21v-3c-4 1-4-2-6-3m14 6v-4q0-1-1-2c5-.6 6-3 6-6q0-2-2-4V2l-4 2q-3-1-6 0L5 2v3Q3 7 3 9c0 3 1 5.4 6 6q-1 1-1 2v2"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+<symbol id="school" viewBox="0 0 24 24"><path d="M2 9l10-6 10 6H2zm3 3v6m5-6v6m4-6v6m5-6v6M2 21h20"/></symbol>
+</svg>
+<header><div class="wrap head">
+<a class="brand" href="#about">Homepage</a>
+<nav id="navigation" aria-label="Main"><a href="#about">About Me</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#honors">Honors and Awards</a><a href="#service">Service</a></nav>
+<a class="cv" download="Baoliang-Chen-CV.pdf" href="CV.pdf"><svg><use href="#download"/></svg>Download CV</a>
+<button id="menu" aria-label="Navigation menu" aria-controls="navigation" aria-expanded="false">☰</button></div></header>
+<div class="wrap layout">
+<aside aria-label="Academic profile">
+<img class="portrait" width="170" height="194" src="assets/portrait.jpg" alt="$name">
+<div class="identity"><div class="author">$name</div>
+<div class="position">$role</div>
+<div class="org">$department<br><a href="$cityu">$university</a></div></div>
+<div class="contact">
+<span class="location"><svg><use href="#pin"/></svg>$location</span>
+<a href="mailto:$email" title="$email"><svg><use href="#mail"/></svg>Email</a>
+<a href="$scholar"><svg><use href="#cap"/></svg>Google Scholar</a>
+<a href="$github"><svg><use href="#git"/></svg>GitHub</a>
+<a href="$dblp"><svg><use href="#book"/></svg>DBLP</a>
+<a href="$orcid"><span class="id">iD</span>ORCID</a>
+<a href="$cityu"><svg><use href="#school"/></svg>CityUHK Scholars</a>
+</div></aside>
+<main>
+<section id="about">
+<div class="role">$role at <a href="$cityu">$university</a></div>
+<h1>$name <span lang="zh-Hans">$chinese</span></h1>
+<p>$bio</p>
+<p>$research You can reach me at <a href="mailto:$email">$email</a>.</p>
+<div class="jump"><a href="#publications" data-view="selected">Selected Publications</a><a href="#publications" data-view="all">All Publications</a><a href="#publications" data-view="pre">Preprints</a><a href="#honors">Honors</a><a href="#service">Services</a><a href="#cv">Curriculum Vitae</a></div></section>
+<section id="news"><h2>News</h2><ul id="newsitems">$newslist</ul></section>
+<section id="publications"><div class="sectiontop"><h2 id="pubtitle">Selected Publications</h2><a class="sch" href="$scholar">Google Scholar ↗</a></div>
+<div class="tools"><div class="tabs" role="group" aria-label="Publication list">
+<button data-mode="selected" aria-pressed="true">Selected</button><button data-mode="all" aria-pressed="false">All <span>$total</span></button><button data-mode="pre" aria-pressed="false">Preprints</button></div>
+<div class="filters"><label><span class="sr">Search papers</span><input type="search" placeholder="Search papers…" autocomplete="off"></label><select aria-label="Publication year" id="year"><option value="">All years</option>$years</select><select aria-label="Sort by" id="sort"><option value="year">Newest</option><option value="cites">Most cited</option></select></div></div>
+<div id="results" role="status" class="sr"></div>
+<div id="papers">$pubs</div><p id="empty" hidden>No papers match these filters. <button id="reset">Clear filters</button></p>
+<div class="legend">* Corresponding author for the marked papers. Citation counts from <a href="$scholar">Google Scholar</a>, $updated.</div>
+<button id="all">View all $total publications ↓</button></section>
+<section id="experience"><h2>Academic Experience</h2><ul class="rowlist">$positions</ul>
+</section><section id="education"><h2>Education</h2><ul class="rowlist">$degrees</ul></section>
+<section id="honors"><h2>Honors &amp; Awards</h2><ul class="rowlist">$honors</ul></section>
+<section id="service"><h2>Professional Service</h2><dl>$services</dl></section>
+<section id="cv"><div><h2>Curriculum Vitae</h2><p>Academic appointments, education, publications, awards and service.</p></div>
+<a class="cv" href="CV.pdf" download="Baoliang-Chen-CV.pdf"><svg><use href="#download"/></svg>Download CV · PDF</a></section>
+<footer><span>$name · Updated $updated</span><a href="#about">Back to top ↑</a></footer>
+</main></div>
+<dialog aria-labelledby="figtitle"><div><h3 id="figtitle"></h3><button id="close" aria-label="Close figure">×</button></div><img alt=""><p></p></dialog>
+<script>$script</script></body></html>

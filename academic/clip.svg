@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#126499"/></marker></defs>
+<rect width="600" height="300" fill="#fff"/>
+<g stroke="#dde5ea" stroke-width="2" fill="none"><circle cx="108" cy="229" r="90"/><circle cx="108" cy="229" r="165"/><path d="M48 229H316 M108 270V25"/></g>
+<path d="M108 229H306" stroke="#902843" stroke-dasharray="9 5" stroke-width="4"/><path d="M108 229L257 81" stroke="#126499" marker-end="url(#a)" stroke-width="6"/><path d="M164 229A56 56 0 0 0 148 189" stroke="#902843" fill="none" stroke-width="4"/>
+<g font-family="Arial" font-size="22" fill="#1e405c"><text x="170" y="210">θ</text><text x="220" y="60">Image</text><text x="225" y="258">Text</text><text x="112" y="130" fill="#126499">‖v‖</text>
+<g text-anchor="middle"><rect x="345" y="32" width="224" height="55" rx="7" fill="#f6e8ed"/><text x="457" y="67">Cosine similarity</text><rect x="345" y="101" width="224" height="55" rx="7" fill="#e1edf9"/><text x="457" y="136">Feature magnitude</text><path d="M345 60H329V187H457V215M345 128H329" fill="none" stroke="#126499" stroke-width="3" marker-end="url(#a)"/><rect x="345" y="220" width="224" height="55" rx="7" fill="#174468"/><text x="457" y="255" fill="white">Quality score</text></g></g></svg>
